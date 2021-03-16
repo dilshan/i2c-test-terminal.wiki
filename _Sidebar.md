@@ -1,3 +1,4 @@
+- [Home](https://github.com/dilshan/i2c-test-terminal/wiki)
 - [Build source code](Build-source-code)
 - [Simple test setup](Simple-test-setup)
 - [Terminal commands](Terminal-Commands)
