@@ -1,0 +1,4 @@
+- [Build source code](Build-source-code)
+- [Simple test setup](Simple-test-setup)
+- [Terminal commands](Terminal-Commands)
+- [Schematic](https://github.com/dilshan/i2c-test-terminal/blob/main/design/i2c-tester.pdf)
