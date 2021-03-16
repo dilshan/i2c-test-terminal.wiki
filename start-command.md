@@ -6,6 +6,6 @@ Issue this command to raise the I2C _START_ condition. Each I2C session initiate
 
       > init 100
       > start
-      > write-address 0xE1
+      > write-address 0xE0
       > write 10
       > stop
