@@ -6,6 +6,6 @@ Write slave address into the I2C bus. In this command, `[VALUE]` is a combinatio
 
       > init 100
       > start
-      > write-address 0xE1
+      > write-address 0xE0
       > write 10
       > stop
