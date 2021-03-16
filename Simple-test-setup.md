@@ -2,7 +2,7 @@ The below diagram illustrates the simple layout to test the I2C terminal. In thi
 
 ![Connection between 24LC01 and I2C Terminal](images/i2c-tester-sample-connection.jpg)
 
-The sample result tested with the above setup is listed below:
+The basic test performs with the above setup are listed below:
 
 <pre>
 I2C Terminal - Copyright (c) 2021 Dilshan R Jayakody. (jayakody2000lk@gmail.com)
