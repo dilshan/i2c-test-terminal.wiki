@@ -7,3 +7,12 @@ The `{FLAG}` parameter also accepts integer values as _ACK_ or _NACK_. For the _
 **Example:**
 
       > init 100
+      > start
+      > write-address 0xA0
+      > write 10
+      > start
+      > write-address 0xA1
+      > read ack
+      > read ack
+      > read
+      > stop
