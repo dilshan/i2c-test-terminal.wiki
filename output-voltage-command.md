@@ -6,7 +6,10 @@ It is recommended to call this function and set the output voltage at the beginn
 
 **Example:**
 
-      output-voltage 3.3v
-      init 100
-      start
+      > output-voltage 3.3v
+      > init 100
+      > start
+      > write-address 0xE1
+      > write 10
+      > stop
       
