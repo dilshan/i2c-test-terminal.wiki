@@ -6,6 +6,6 @@ Issue this command to raise the I2C _STOP_ condition. A Stop condition always de
 
       > init 100
       > start
-      > write-address 0xE1
+      > write-address 0xE0
       > write 10
       > stop
